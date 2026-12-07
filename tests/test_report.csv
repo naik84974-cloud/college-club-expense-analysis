@@ -1,0 +1,5 @@
+case_id,input,expected_behavior,actual_behavior,result
+TC01,12-row supplied dataset,Remove only repeated transaction ID; impute missing amount; save 11 rows,11 rows; 1 repeated ID removed; missing amount imputed with median ₹115,PASS
+TC02,Empty input table,Raise a clear ValueError,ValueError: Input table is empty.,PASS
+TC03,All amounts missing,Raise a clear ValueError; do not fabricate a total,ValueError: All amounts are missing or non-numeric; median imputation is impossible.,PASS
+TC04,Unexpected category 'Miscellaneous',Preserve category and include it in grouping,Category retained; groupby can calculate its total,PASS

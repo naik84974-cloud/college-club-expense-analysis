@@ -1,0 +1,13 @@
+transaction_id,category,amount
+TXN101,Supplies,120
+TXN102,Food,80
+TXN103,Transport,150
+TXN104,Supplies,200
+TXN105,Food,
+TXN106,Transport,150
+TXN107,Supplies,100
+TXN108,Food,120
+TXN109,Transport,90
+TXN104,Supplies,200
+TXN111,Food,60
+TXN112,Transport,110
